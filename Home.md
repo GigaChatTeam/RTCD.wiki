@@ -23,8 +23,6 @@ Was the authorization completed?
 * FALSE
 * * The connection will be closed with code `406`
 
-### Communication
-
 Common commands template
 
 **\<COMMAND\>%\<CONTROLHASH\>%\<DATA\>**
