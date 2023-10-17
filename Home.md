@@ -46,3 +46,6 @@ Common commands template
 | Communication | `USER-CHANNELS-MESSAGES-POST-FORWARD-MESSAGE` |  |  | **Not implemented** |
 | Communication | `USER-CHANNELS-MESSAGES-POST-FORWARD-POST` |  |  | **Not implemented** |
 
+# Basic commands (Outgoing)
+| Command category  | Full intentions of command | Full description of command | Arguments | Current version and last applied commit |
+| :-------------: | :-------------: | ------------- | ------------- | ------------- |
