@@ -52,6 +52,6 @@ Common commands template
 |       System       |         `SYSTEM-CHANNELS-LISTEN-ADD`          | Add channel to active listening                | `client` - `INT64`: ID of client to add listening to channel<br>`channel` - `INT64`: Target channel for adding listening    |            **Not released**             |
 |       System       |        `SYSTEM-CHANNELS-LISTEN-REMOVE`        |                                                |                                                                                                                             |           **Not implemented**           |
 
-# Basic commands (Outcoming)
+# Basic commands (Outgoing)
 | Command category | Full intentions of command | Full description of command | Arguments | Current version and last applied commit |
 |:----------------:|:--------------------------:|-----------------------------|-----------|-----------------------------------------|
